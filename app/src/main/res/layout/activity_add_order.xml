@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_grey"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Шапка -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/primary_color"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="➕ Новый заказ"
+                android:textColor="@color/white"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:gravity="center" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Добавление заказа для клиента"
+                android:textColor="@color/white"
+                android:textSize="14sp"
+                android:gravity="center"
+                android:layout_marginTop="8dp" />
+
+        </LinearLayout>
+
+        <!-- Форма -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/white"
+            android:padding="20dp"
+            android:layout_marginTop="16dp">
+
+            <!-- Клиент -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="👤 Имя клиента"
+                android:textColor="@color/text_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingBottom="8dp" />
+
+            <EditText
+                android:id="@+id/edit_client_name"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Введите ФИО клиента"
+                android:background="@drawable/edittext_background"
+                android:padding="12dp"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Автомобиль -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🚗 Модель автомобиля"
+                android:textColor="@color/text_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingBottom="8dp" />
+
+            <EditText
+                android:id="@+id/edit_car_model"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Марка и модель автомобиля"
+                android:background="@drawable/edittext_background"
+                android:padding="12dp"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Выбор услуг -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🔧 Выберите услуги"
+                android:textColor="@color/text_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingBottom="8dp" />
+
+            <Button
+                android:id="@+id/btn_select_services"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="📋 Выбрать услуги"
+                android:textColor="@color/primary_color"
+                android:textSize="16sp"
+                android:background="@drawable/button_border"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/text_selected_services"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🔧 Услуги: не выбраны"
+                android:textColor="@color/text_secondary"
+                android:textSize="14sp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Выбор запчастей -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🔩 Выберите запчасти"
+                android:textColor="@color/text_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingBottom="8dp" />
+
+            <Button
+                android:id="@+id/btn_select_parts"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="📋 Выбрать запчасти"
+                android:textColor="@color/primary_color"
+                android:textSize="16sp"
+                android:background="@drawable/button_border"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/text_selected_parts"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🔩 Запчасти: не выбраны"
+                android:textColor="@color/text_secondary"
+                android:textSize="14sp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Описание -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📝 Описание проблемы / работ"
+                android:textColor="@color/text_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingBottom="8dp" />
+
+            <EditText
+                android:id="@+id/edit_description"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:hint="Подробное описание проблемы или требуемых работ"
+                android:background="@drawable/edittext_background"
+                android:padding="12dp"
+                android:gravity="top"
+                android:textSize="16sp"
+                android:inputType="textMultiLine"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Кнопка сохранения -->
+            <Button
+                android:id="@+id/btn_save_order"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="💾 Сохранить заказ"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:background="@color/primary_color" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
